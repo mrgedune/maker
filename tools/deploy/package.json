@@ -1,0 +1,8 @@
+{
+  "name": "maker-deploy-tools",
+  "private": true,
+  "description": "The wrangler the maker's site and room service go online with, pinned by this folder's own lockfile (tools/deploy-tools.mjs installs it with npm ci --ignore-scripts). Raise a version here on purpose, vet it, run `npm install --package-lock-only --ignore-scripts --before=<a date a week back>` in this folder (no package newer than a week) and commit both files.",
+  "dependencies": {
+    "wrangler": "4.171.1"
+  }
+}

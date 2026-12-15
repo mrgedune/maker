@@ -1,7 +1,8 @@
 // The maker's co-op room service on Cloudflare: a Worker that sends each room
 // code to its own Durable Object, which runs room.js. Adapted from Critical
 // Response's (server/rooms/worker.js), not shared. Deployed from this folder
-// with `npx wrangler deploy`, only on David's word.
+// with `node ../../tools/deploy-tools.mjs wrangler deploy` (the repo's pinned
+// wrangler), only on David's word.
 //
 //   wss://<worker>/rooms/new?v=<build>&name=<name>    a new room, a fresh code
 //   wss://<worker>/rooms/ABCD?v=<build>&name=<name>   that room

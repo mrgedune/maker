@@ -1,5 +1,6 @@
-// The maker's co-op room service. Deployed from this folder with
-// `npx wrangler deploy`, only on David's word. Its address is the account's
+// The maker's co-op room service. Deployed from this folder with the repo's
+// pinned wrangler, `node ../../tools/deploy-tools.mjs wrangler deploy`, only on
+// David's word. Its address is the account's
 // workers.dev one, which site/js/net/rooms.js and the site's CSP
 // (site/_headers) name.
 {

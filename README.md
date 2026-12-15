@@ -43,10 +43,17 @@ JavaScript modules, and Node 20 or later runs the tools and the tests.
     games or what is in them (the list is in `tools/build-site.mjs`).
   - `npm run serve -- 5181 dist` serves it to try before it goes up.
 - `dist/` goes to the Cloudflare Pages project `rabbithouse-maker`
-  (maker.rabbithouse.art).
+  (maker.rabbithouse.art): first `--branch preview`
+  (https://preview.rabbithouse-maker.pages.dev), then live only on David's
+  word (studio-hq `docs/deploy-protocol.md`).
 - The room service is a Cloudflare Worker with a Durable Object per room,
-  deployed from `server/rooms/` with `wrangler deploy`
-  (wss://maker-rooms.mrgedune.workers.dev).
+  deployed from `server/rooms/` with `node ../../tools/deploy-tools.mjs
+  wrangler deploy` (wss://maker-rooms.mrgedune.workers.dev).
+- Both upload with the repo's own wrangler, pinned in `tools/deploy` with its
+  lockfile; `tools/deploy-tools.mjs` installs it with `npm ci
+  --ignore-scripts` (`node tools/deploy-tools.mjs` prints the version). Never
+  `npx wrangler`. A new version is vetted first, then both files in
+  `tools/deploy` are committed together.
 
 ## Folders
 
